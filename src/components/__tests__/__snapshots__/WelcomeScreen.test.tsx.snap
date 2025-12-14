@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`WelcomeScreen Component > debe hacer match con el snapshot 1`] = `
+<div>
+  <div
+    style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 70vh; text-align: center; gap: 20px;"
+  >
+    <h2>
+      ¡Bienvenido Maestro Pokémon!
+    </h2>
+    <p>
+      Empieza a buscar cartas y encuentra todas tus favoritas
+    </p>
+    <img
+      alt="Dorso carta Pokemon"
+      src="https://decartascoleccionables.com/wp-content/uploads/2021/01/dorso-carta-pokemon-725x1024.jpg"
+      style="width: 150px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);"
+    />
+    <button
+      style="padding: 10px 20px; font-size: 1.2rem; background-color: rgb(255, 80, 80); color: white; border: medium; border-radius: 50px; cursor: pointer; margin-top: 20px;"
+    >
+      Comenzar Aventura
+    </button>
+  </div>
+</div>
+`;

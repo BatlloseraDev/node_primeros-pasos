@@ -1,0 +1,46 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CardManager Component > debe hacer match con el snapshot (estado inicial) 1`] = `
+<div>
+  <div
+    style="display: flex; gap: 20px; max-width: 1000px; margin: 0px auto; height: 600px;"
+  >
+    <div
+      style="flex: 1 1 0%; border: 2px dashed rgb(204, 204, 204); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; align-items: center; background-color: rgb(249, 249, 249);"
+    >
+      <h3>
+        🔎 Buscador
+      </h3>
+      <button
+        style="padding: 10px 20px; background-color: rgb(59, 76, 202); color: white; border: medium; border-radius: 5px; cursor: pointer; font-size: 1rem; margin-bottom: 20px;"
+      >
+        Cargar Carta Aleatoria
+      </button>
+      <div
+        style="min-height: 300px; display: flex; align-items: center; justify-content: center;"
+      >
+        <p
+          style="margin-top: 20px; color: rgb(136, 136, 136);"
+        >
+          Dale al botón para encontrar cartas, puede tardar un poquito...
+        </p>
+      </div>
+    </div>
+    <div
+      style="flex: 1 1 0%; border: 2px solid rgb(59, 76, 202); border-radius: 10px; padding: 20px; background-color: rgb(238, 244, 255); overflow-y: auto;"
+    >
+      <h3>
+        ❤️ Mazo Favorito (
+        0
+        )
+      </h3>
+      <p>
+        Arrastra cartas aquí...
+      </p>
+      <div
+        style="display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 10px; margin-top: 20px;"
+      />
+    </div>
+  </div>
+</div>
+`;
